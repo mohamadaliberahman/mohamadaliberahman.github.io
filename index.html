@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="description" content="Beyond the Proof — a bilingual mathematical research blog for Mohamad Ali Berahman. Mathematics, formal proofs, computation and open questions.">
-<meta name="theme-color" content="#183c42">
+<meta name="theme-color" content="#000000">
 <title>Beyond the Proof | Mohamad Ali Berahman</title>
 <script>
 window.MathJax = {tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','$$'],['\\[','\\]']],processEscapes:true},options:{skipHtmlTags:['script','noscript','style','textarea','pre','code']}};
@@ -16,51 +16,47 @@ window.MathJax = {tex:{inlineMath:[['$','$'],['\\(','\\)']],displayMath:[['$$','
 html[dir=rtl] body{font-family:Tahoma,'Segoe UI',Arial,sans-serif;line-height:1.9}html[dir=rtl] .brand-name,html[dir=rtl] .hero h1,html[dir=rtl] .section-heading h2,html[dir=rtl] .post h3,html[dir=rtl] .featured h3,html[dir=rtl] .sidebox h2,html[dir=rtl] .article h1,html[dir=rtl] .page-title,html[dir=rtl] .article h2{font-family:Tahoma,'Segoe UI',Arial,sans-serif;letter-spacing:0}html[dir=rtl] .brand-name{font-family:Georgia,serif;direction:ltr;letter-spacing:-.055em}html[dir=rtl] .hero h1{font-size:clamp(29px,4vw,47px);line-height:1.55}html[dir=rtl] .post h3,html[dir=rtl] .featured h3{font-size:24px;line-height:1.6}html[dir=rtl] .eyebrow,html[dir=rtl] .category{letter-spacing:0}html[dir=rtl] .math-art,html[dir=rtl] mjx-container{direction:ltr}
 @media(max-width:850px){.wrap{padding-inline:22px}.section-grid{gap:26px;grid-template-columns:minmax(0,1fr) 235px}.hero{padding:30px;grid-template-columns:1fr .65fr}.nav{gap:21px}}
 @media(max-width:650px){.wrap{padding-inline:18px}.masthead{flex-direction:column;align-items:stretch;gap:17px;padding-block:22px 18px}.brand-name{font-size:34px}.search{width:100%}.nav{gap:19px;flex-wrap:nowrap;overflow-x:auto;min-height:48px}.nav a{white-space:nowrap;padding-block:12px}.hero{grid-template-columns:1fr;padding:25px;margin-top:18px;gap:18px}.hero h1{font-size:40px}.math-art{border-inline-start:0;border-top:1px solid #c3d6cc;min-height:115px;padding-block:12px}.art-large{font-size:56px}.art-small{font-size:17px}.art-label{font-size:11px}.section-grid{grid-template-columns:1fr;gap:32px;margin-top:28px}.sidebar{border-inline-start:0;border-top:1px solid var(--line);padding-inline-start:0;padding-top:24px}.featured h3{font-size:28px}.post h3{font-size:25px}.top small{font-size:11px}.section-heading h2{font-size:25px}.article h1{font-size:35px}}
+/* Beyond the Proof: high-contrast dark theme */
 :root {
+    color-scheme: dark;
     --paper: #000000;
     --white: #121212;
-    --ink: #eeeeee;
+    --ink: #f0f0f0;
     --muted: #aaaaaa;
-    --teal: #55c5bd;
+    --teal: #69d6ce;
+    --accent: #f0a789;
     --line: #303030;
-    --pale: #181818;
+    --pale: #191919;
 }
-
-body { background: #000000; }
-
+body { background: #000; color: var(--ink); }
+.top, .footer { background: #101010; color: #d3e4e0; }
 .hero, .article-block, .side-note {
-    background: #121212;
-    border-color: #303030;
+    background: #111111;
+    border-color: #343434;
 }
-
+.hero .eyebrow, .category, .article-block strong { color: var(--teal); }
+.hero p, .post p, .featured p, .sidebox p, .page-content p,
+.side-note, .nav a { color: #c9c9c9; }
+.nav a.active { color: var(--teal); border-bottom-color: var(--teal); }
+.search input, .chip { background: #181818; color: #f0f0f0; border-color: #444; }
+.search input::placeholder { color: #aaa; }
+.hero .cta { background: var(--teal); color: #051816; }
 .math-art {
-    border-color: #303030;
-    color: #55c5bd;
+    border-color: #343434;
+    color: #69d6ce;
+    background-image: linear-gradient(to right,#69d6ce12 1px,transparent 1px),
+                      linear-gradient(to bottom,#69d6ce12 1px,transparent 1px);
 }
-
-.hero p, .post p, .featured p,
-.sidebox p, .page-content p, .nav a {
-    color: #cccccc;
+.art-large, .art-small, .art-label { color: var(--teal); }
+.sample { color: #f0a789; }
+.catbtn, .archivebtn { border-bottom-color: #252525; }
+.catbtn.active, .archivebtn.active, .catbtn:hover, .archivebtn:hover {
+    background: #191919; color: var(--teal);
 }
-
-.search input, .chip {
-    background: #181818;
-    color: #ffffff;
-    border-color: #303030;
-}
-
-.hero .cta {
-    background: #55c5bd;
-    color: #000000;
-}
-
-.art-large, .art-small, .art-label {
-    color: #55c5bd;
-}
-
-.top, .footer {
-    background: #101010;
-}
+pre { background: #142423; color: #edf5f2; }
+.copy { background: #24413e; color: #e8faf6; }
+.lang button.active { background: var(--teal); color: #051816; }
+.math-fallback, .meta, .count { color: var(--muted); }
 </style>
 </head>
 <body>
