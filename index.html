@@ -83,7 +83,7 @@ pre { background: #142423; color: #edf5f2; }
 </header>
     
 <!-- Voices of Mathematics -->
-<section style="
+<section id="voices-of-mathematics" hidden style="
     background:#080808;
     border:1px solid #806638;
     border-radius:12px;
@@ -269,6 +269,7 @@ function renderHeader(r){
  $("#search").placeholder=tr("search");$("#search").setAttribute("aria-label",tr("search"));
  ["en","fa"].forEach(l=>{$("#"+l).classList.toggle("active",l===lang);$("#"+l).setAttribute("aria-pressed",String(l===lang))});
  $("#nav").innerHTML=navItems.map(n=>`<a href="#${n}" class="${r===n||(r.startsWith("post/")&&n==="notes")?"active":""}" ${r===n?'aria-current="page"':""}>${tr(n)}</a>`).join("");
+ $("#voices-of-mathematics").hidden=r!=="home";
  $("#hero").hidden=r!=="home"||!!(topic||year||query);
  $("#hero").innerHTML=`<div><div class="eyebrow">${tr("heroTag")}</div><h1>${tr("heroTitle")}</h1><p>${tr("heroText")}</p><a class="cta" href="#notes">${tr("browse")}</a></div><div class="math-art" aria-hidden="true"><div class="art-large">∀ · ∃ · ∴</div><div class="art-small">G(t) = (V(t), E(t))</div><div class="art-label">${tr("art")}</div></div>`;
 }
